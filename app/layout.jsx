@@ -2,7 +2,8 @@ import './globals.css';
 
 export const metadata = {
   title: 'FinanceQuest',
-  description: 'FinanceQuest: uma abordagem gamificada para educação financeira no ensino médio.'
+  description: 'FinanceQuest: uma abordagem gamificada para educação financeira no ensino médio.',
+  appleWebApp: { title: 'FinanceQuest' }
 };
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#0a1222' };
 
