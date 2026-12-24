@@ -16,7 +16,7 @@ export default function RootLayout({ children }) {
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
         <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('fq_tema');if(t)document.documentElement.dataset.fq=t}catch(e){}" }} />
       </head>
-      <body>{children}</body>
+      <body>{children}<script src="/ptr.js" data-cor="#5ab4e5" data-fundo="#16243f" defer /></body>
     </html>
   );
 }
